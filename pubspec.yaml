@@ -28,7 +28,7 @@ dependencies:
   uuid: ^4.6.0
 
 dev_dependencies:
-  bloc_test: ^10.0.1
+  bloc_test: ^10.0.2
   flutter_native_splash: ^2.4.8
   flutter_test:
     sdk: flutter
