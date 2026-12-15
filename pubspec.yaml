@@ -19,7 +19,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   get_it: ^9.3.0
-  http: ^1.6.0
+  http: ^1.7.0
   image_picker: ^1.2.4
   intl: ^0.20.3
   meta: ^1.18.0
